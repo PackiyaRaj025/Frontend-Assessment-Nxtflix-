@@ -1,0 +1,37 @@
+/* Global design tokens used across the whole NXTFLIX app */
+:root {
+  --color-bg: #0b0b0f;
+  --color-surface: #17171d;
+  --color-surface-light: #232329;
+  --color-surface-lighter: #2e2e36;
+  --color-border: #2c2c34;
+  --color-white: #f5f5f7;
+  --color-text-muted: #9d9da8;
+  --color-accent: #e5304a;
+  --color-accent-hover: #c9223b;
+  --color-gold: #f5c542;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  background-color: var(--color-bg);
+  color: var(--color-white);
+}
+
+a {
+  color: inherit;
+}
+
+button {
+  font-family: inherit;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}

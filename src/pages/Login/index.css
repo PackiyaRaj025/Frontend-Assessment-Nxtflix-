@@ -1,0 +1,128 @@
+.login-page {
+  min-height: 100vh;
+  display: flex;
+}
+
+.login-brand-panel {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  padding: 60px 70px;
+  background: linear-gradient(
+      160deg,
+      rgba(11, 11, 15, 0.55),
+      rgba(11, 11, 15, 0.9)
+    ),
+    url("https://picsum.photos/seed/nxtflixhero/1600/900") center/cover
+      no-repeat;
+}
+
+.login-brand-logo {
+  font-size: 46px;
+  font-weight: 800;
+  color: var(--color-accent);
+  letter-spacing: 1px;
+  margin: 0 0 16px;
+}
+
+.login-brand-tagline {
+  font-size: 20px;
+  color: var(--color-white);
+  max-width: 420px;
+  line-height: 1.5;
+}
+
+.login-form-panel {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--color-bg);
+  padding: 40px;
+}
+
+.login-form {
+  width: 100%;
+  max-width: 380px;
+  display: flex;
+  flex-direction: column;
+}
+
+.login-form-title {
+  font-size: 28px;
+  font-weight: 800;
+  color: var(--color-white);
+  margin: 0 0 24px;
+}
+
+.login-error-banner {
+  background-color: rgba(229, 9, 20, 0.15);
+  border: 1px solid var(--color-accent);
+  color: var(--color-accent);
+  padding: 10px 14px;
+  border-radius: 6px;
+  font-size: 14px;
+  margin: 0 0 18px;
+}
+
+.login-label {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--color-text-muted);
+  margin-bottom: 6px;
+}
+
+.login-input {
+  background-color: var(--color-surface);
+  border: 1.5px solid var(--color-border);
+  border-radius: 6px;
+  padding: 12px 14px;
+  font-size: 15px;
+  color: var(--color-white);
+  margin-bottom: 20px;
+  font-family: inherit;
+}
+
+.login-input:focus {
+  outline: none;
+  border-color: var(--color-accent);
+}
+
+.login-submit-button {
+  background-color: var(--color-accent);
+  color: var(--color-white);
+  border: none;
+  border-radius: 6px;
+  padding: 14px;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+  font-family: inherit;
+  transition: background-color 0.15s ease;
+}
+
+.login-submit-button:hover:not(:disabled) {
+  background-color: var(--color-accent-hover);
+}
+
+.login-submit-button:disabled {
+  cursor: not-allowed;
+  opacity: 0.7;
+}
+
+@media (max-width: 800px) {
+  .login-page {
+    flex-direction: column;
+  }
+
+  .login-brand-panel {
+    padding: 50px 30px;
+    min-height: 240px;
+  }
+
+  .login-form-panel {
+    padding: 30px 20px;
+  }
+}

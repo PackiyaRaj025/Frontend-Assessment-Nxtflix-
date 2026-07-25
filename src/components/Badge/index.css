@@ -1,0 +1,31 @@
+.nxtflix-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 13px;
+  font-weight: 700;
+  border-radius: 4px;
+  padding: 4px 8px;
+  line-height: 1;
+}
+
+.nxtflix-badge-icon {
+  display: flex;
+  align-items: center;
+}
+
+/* Rating badge: dark background with gold star, sits on top of posters */
+.nxtflix-badge-rating {
+  background-color: rgba(0, 0, 0, 0.75);
+  color: var(--color-gold);
+  backdrop-filter: blur(2px);
+}
+
+/* Count badge: small crimson circle used for the Watch Later count */
+.nxtflix-badge-count {
+  background-color: var(--color-accent);
+  color: var(--color-white);
+  border-radius: 999px;
+  padding: 2px 7px;
+  font-size: 12px;
+}

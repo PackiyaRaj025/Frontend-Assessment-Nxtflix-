@@ -1,0 +1,61 @@
+.nxtflix-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 12px 24px;
+  border-radius: 6px;
+  border: none;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.15s ease, opacity 0.15s ease;
+  font-family: inherit;
+}
+
+.nxtflix-button:hover {
+  transform: translateY(-1px);
+}
+
+.nxtflix-button:disabled {
+  cursor: not-allowed;
+  opacity: 0.6;
+  transform: none;
+}
+
+.nxtflix-button-icon {
+  display: flex;
+  align-items: center;
+}
+
+/* Primary: solid crimson button, used for main actions like Sign In */
+.nxtflix-button-primary {
+  background-color: var(--color-accent);
+  color: var(--color-white);
+}
+
+.nxtflix-button-primary:hover:not(:disabled) {
+  background-color: var(--color-accent-hover);
+}
+
+/* Secondary: solid light button */
+.nxtflix-button-secondary {
+  background-color: var(--color-surface-light);
+  color: var(--color-white);
+}
+
+.nxtflix-button-secondary:hover:not(:disabled) {
+  background-color: var(--color-surface-lighter);
+}
+
+/* Outline: transparent with border, used for Go Back / Browse Movies */
+.nxtflix-button-outline {
+  background-color: transparent;
+  color: var(--color-white);
+  border: 1.5px solid var(--color-border);
+}
+
+.nxtflix-button-outline:hover:not(:disabled) {
+  border-color: var(--color-accent);
+  color: var(--color-accent);
+}
