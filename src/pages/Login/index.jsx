@@ -56,7 +56,7 @@ const Login = () => {
           )}
 
           <label className="login-label" htmlFor="email">
-            Email
+            Email [admin@example.com]
           </label>
           <input
             id="email"
@@ -68,7 +68,7 @@ const Login = () => {
           />
 
           <label className="login-label" htmlFor="password">
-            Password
+            Password [admin123]
           </label>
           <input
             id="password"
